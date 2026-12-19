@@ -47,9 +47,9 @@ while True:
         }
     )
 
-    print("\n========== Conversation History ==========")
+print("\n========== Conversation History ==========")
 
-    for message in messages:
-        print(f"{message['role'].title()} : {message['content']}")
+for message in messages:
+    print(f"{message['role'].title()} : {message['content']}")
 
-    print("==========================================")
+print("==========================================")

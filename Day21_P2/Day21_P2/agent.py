@@ -10,7 +10,7 @@ from tools import (
 )
 
 
-MODEL = "qwen3:4b"
+MODEL = "qwen3:1.7b"
 
 
 AVAILABLE_TOOLS = {

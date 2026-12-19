@@ -3,7 +3,7 @@ from tools import (
     search_web,
     read_webpage
 )
-MODEL = "qwen3:4b"
+MODEL = "qwen3:1.7b"
 AVAILABLE_TOOLS = {
     "search_web": search_web,
     "read_webpage": read_webpage

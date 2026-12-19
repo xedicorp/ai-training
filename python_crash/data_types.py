@@ -1,0 +1,5 @@
+item = "Notebook"      # str (text)
+quantity = 3           # int (whole number)
+price = 45.50          # float (decimal)
+is_paid = True         # bool (True/False)
+print(type(price))

@@ -10,7 +10,7 @@ from tools import (
     verify_finding,
 )
 
-MODEL = "qwen3:4b"
+MODEL = "qwen3:1.7b"
 TARGET_VERIFIED_NOTES = 2
 
 AVAILABLE_TOOLS = {

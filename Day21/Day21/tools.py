@@ -7,7 +7,7 @@ from bs4 import BeautifulSoup
 from ollama import chat
 
 _RESEARCH_NOTES: List[Dict[str, Any]] = []
-MODEL = "qwen3:4b"
+MODEL = "qwen3:1.7b"
 
 
 def clear_research_notes() -> None:

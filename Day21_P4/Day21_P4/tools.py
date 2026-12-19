@@ -7,7 +7,7 @@ from urllib.parse import urlparse, parse_qs
 from ollama import chat
 
 research_notes = []
-MODEL = "qwen3:4b"
+MODEL = "qwen3:1.7b"
 
 def search_web(query, max_results=5):
     """

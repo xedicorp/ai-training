@@ -1,0 +1,10 @@
+{
+  "tickets": 5,
+  "customers": [
+    "Asha",
+    "Ben",
+    "Chen",
+    "Dara",
+    "Eli"
+  ]
+}
