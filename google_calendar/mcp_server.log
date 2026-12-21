@@ -1,0 +1,2 @@
+2026-12-21 16:24:23,459 - mcp.server.lowlevel.server - DEBUG - Initializing server 'google-integrator'
+2026-12-21 16:24:23,608 - asyncio - DEBUG - Using proactor: IocpProactor

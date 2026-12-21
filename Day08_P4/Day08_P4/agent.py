@@ -46,19 +46,19 @@ def planner(user_request, tools):
     ###Then create a prompt by combining user input and Tool Description.  and Give this prompt to Ollama. ###
 
     prompt = f"""
-You are an AI Planner.
+        You are an AI Planner.
 
-Available Tools
+        Available Tools
 
-{tool_descriptions}
+        {tool_descriptions}
 
-Instructions
+        Instructions
 
-1. Select the best tool.
-2. Reply ONLY with the tool name.
-3. Do not explain.
+        1. Select the best tool.
+        2. Reply ONLY with the tool name.
+        3. Do not explain.
 
-User Request
+        User Request
 
 {user_request}
 """
@@ -86,23 +86,23 @@ User Request
 def generate_response(user_request, tool_result):
 
     prompt = f"""
-The user asked:
+    The user asked:
 
-{user_request}
+    {user_request}
 
-The tool returned:
+    The tool returned:
 
-{tool_result}
+    {tool_result}
 
-Respond directly to the user in a natural, conversational way.
+    Respond directly to the user in a natural, conversational way.
 
-Use the tool result as the factual source.
-Transform raw tool output into a human-friendly answer.
-Do not simply copy raw values when a natural sentence would be better.
-Do not add information that is not needed to answer the request.
-Do not mention tools, internal processing, planning, or reasoning.
-Keep the response concise.
-"""
+    Use the tool result as the factual source.
+    Transform raw tool output into a human-friendly answer.
+    Do not simply copy raw values when a natural sentence would be better.
+    Do not add information that is not needed to answer the request.
+    Do not mention tools, internal processing, planning, or reasoning.
+    Keep the response concise.
+    """
 
     response = client.chat.completions.create (
 
