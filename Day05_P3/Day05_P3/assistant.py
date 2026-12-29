@@ -64,7 +64,7 @@ while True:
 
     text = user_input.lower()
 
-    if text.startswith("summarize "):
+    if text.startswith("summarize"):
         filename = user_input[10:].strip()
         file_content = read_text_file(
     	"data/" + filename
@@ -151,25 +151,25 @@ while True:
         )
 
         prompt = f"""
-You are given a document.
+        You are given a document.
 
-Answer the user's question using
-only the information present
-in the document.
+        Answer the user's question using
+        only the information present
+        in the document.
 
-If the answer is not available,
-say:
-'I couldn't find that information
-in the document.'
+        If the answer is not available,
+        say:
+        'I couldn't find that information
+        in the document.'
 
-Document:
+        Document:
 
-{file_content}
+        {file_content}
 
-Question:
+        Question:
 
-{question}
-"""
+        {question}
+        """
 
 
 

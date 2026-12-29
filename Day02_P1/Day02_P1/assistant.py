@@ -1,3 +1,4 @@
+from httpx import stream
 from openai import OpenAI
 from dotenv import load_dotenv
 import os
@@ -30,12 +31,26 @@ while True:
         print("\nAI  : Goodbye! Have a great day.")
         break
 
+        #with stream example
     response = client.chat.completions.create(
         model=os.getenv("MODEL"),
-        messages=messages
+        messages=messages,
+        stream=True,
+        extra_body={
+        "options": {
+            "num_thread": 2,   # Match your Core i7's physical cores (check Task Manager -> Performance -> CPU)
+            "num_ctx": 2048    # Keeps context compact so responses start faster
+        }
+        }
     )
 
-    ai_reply = response.choices[0].message.content
+    ai_reply=""
+    for chunk in response:
+        content = chunk.choices[0].delta.content
+        if content:
+            ai_reply=ai_reply + content
+            print(content, end="", flush=True)
+    #ai_reply = response.choices[0].message.content
 
     print("\nAI :", ai_reply)
 
